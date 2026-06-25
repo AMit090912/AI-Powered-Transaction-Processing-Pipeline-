@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtualenv
+.venv/
+venv/
+env/
+
+# Local secrets & state
+.env
+*.db
+_uploads/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
