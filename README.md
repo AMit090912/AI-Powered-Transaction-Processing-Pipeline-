@@ -10,6 +10,11 @@ The entire stack — API, worker, Redis, PostgreSQL — starts with a single
 is configured the pipeline transparently uses a deterministic, offline engine, so
 it always produces a complete result.
 
+## 🎥 Demo & Diagram
+
+- **3-minute technical walkthrough (video):** https://1drv.ms/v/c/8cfd3edcb7cbbffa/IQDD0-EGd9DGSb0O6LOKSuRKAdk6Dj1V27wqfWjZ2ZYYsRI?e=ZYynt4
+- **High-level architecture diagram:** https://1drv.ms/i/c/8cfd3edcb7cbbffa/IQAkFCejQFWFSY0iHg998jz2ASgtnohzpQ24bJHY5g1qfI0?e=GAhoSt
+
 ---
 
 ## TL;DR — run it
